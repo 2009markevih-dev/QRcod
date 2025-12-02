@@ -1,0 +1,119 @@
+<!-- 
+
+Welcome to GDB Online.
+GDB online is an online compiler and debugger tool for C, C++, Python, Java, PHP, Ruby, Perl,
+C#, OCaml, VB, Swift, Pascal, Fortran, Haskell, Objective-C, Assembly, HTML, CSS, JS, SQLite, Prolog.
+Code, Compile, Run and Debug online from anywhere in world.
+
+-->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакт</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Impact", sans-serif;
+            background: url("your-image.jpg") no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .box {
+            padding: 40px 60px;
+            border-radius: 20px;
+            text-align: center;
+            animation: intro 1.5s ease-out forwards;
+            opacity: 0;
+        }
+
+        /* Початковий неон для всього тексту */
+        h2, p, .custom-text {
+            color: #ffffff;
+            text-shadow:
+                0 0 10px #ff0000,
+                0 0 25px #ff3300,
+                0 0 40px #ff5500,
+                0 0 80px #ff2200;
+            animation: neonFade 4s ease-out forwards;
+        }
+
+        /* ---- ФІНАЛЬНІ КОЛЬОРИ ---- */
+        h2 { /* ім'я → червоний */
+            animation: neonFade 4s ease-out forwards, toRed 4s ease-out forwards;
+        }
+        p { /* номер → золотий */
+            animation: neonFade 4s ease-out forwards, toGold 4s ease-out forwards;
+        }
+        .custom-text { /* текст → синій */
+            animation: neonFade 4s ease-out forwards, toBlue 4s ease-out forwards;
+        }
+
+
+        /* Анімація появи (одноразово) */
+        @keyframes intro {
+            0% {
+                transform: scale(0.4) rotate(-5deg);
+                opacity: 0;
+                filter: blur(5px);
+            }
+            60% {
+                transform: scale(1.05) rotate(1deg);
+                opacity: 1;
+                filter: blur(0);
+            }
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+        }
+
+        /* Плавне зникання неону */
+        @keyframes neonFade {
+            0% {
+                text-shadow:
+                    0 0 10px #ff0000,
+                    0 0 25px #ff3300,
+                    0 0 40px #ff5500,
+                    0 0 80px #ff2200;
+            }
+            100% {
+                text-shadow: none;
+            }
+        }
+
+        /* Перехід у кінцеві кольори */
+        @keyframes toRed {
+            0% { color: #ffffff; }
+            100% { color: #ff0000; }
+        }
+
+        @keyframes toGold {
+            0% { color: #ffffff; }
+            100% { color: #ffd700; }
+        }
+
+        @keyframes toBlue {
+            0% { color: #ffffff; }
+            100% { color: #00aaff; }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Ілля</h2>
+        <p>+380 98 381 08 69</p>
+
+        <div class="custom-text">
+            Особистий ТГ: @Illya_25
+        </div>
+    </div>
+</body>
+</html>
+
